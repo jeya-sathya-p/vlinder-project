@@ -1,0 +1,174 @@
+=== Session 3 ===
+What I changed after last session's feedback (1 adjustments):
+  - question budget: 4 questions -> 2 questions   (because too many questions up front)
+How I currently differ from my defaults, because of you:
+  - difficulty: default 0.50 -> now 0.71 (learned from: material felt too easy)
+  - task length: default 55 min -> now 35 min (learned from: tasks felt too long)
+  - question budget: default 6 questions -> now 2 questions (learned from: too many questions up front)
+  - worked-example density: default 0.50 -> now 0.80 (learned from: you wanted more worked examples)
+
+Question budget today: 2 (you told me how many questions you like).
+
+? COACH ASKS: What do you want to achieve? Be as specific as you can.
+> USER: prepare a 15 minute conference talk
+
+? COACH ASKS: How many days until the deadline?
+> USER: 9
+
+I assumed the following (tell me if any are wrong):
+  - topics: generic sub-topics (default)
+  - hours per day: 3.0 (your usual)
+  - level: intermediate (your usual)
+
+Plan for: prepare a 15 minute conference talk
+9 days, 3 h/day, level intermediate, topics: fundamentals, hands-on problems, common pitfalls
+Stages: Diagnose (1d) -> Learn (3d) -> Practice (3d) -> Simulate (1d) -> Polish (1d)
+Rest rhythm: every 7th day is a half-day (days 7).
+
+--- Stage 1/5: Diagnose (1 day) ---
+Purpose: Find out what you already know and where the gaps are.
+A typical day (3 h):
+  1. [35 min] Closed-book self-quiz on fundamentals
+       Done when: you have a score per topic.
+  2. [35 min] List what you couldn't answer on hands-on problems; rank the gaps
+       Done when: you have a ranked gap list. Example: take one case on hands-on problems, solve it end-to-end and say each step aloud.
+  3. [35 min] Closed-book self-quiz on common pitfalls
+       Done when: you have a score per topic. Example: take one case on common pitfalls, solve it end-to-end and say each step aloud.
+  4. [35 min] List what you couldn't answer on fundamentals; rank the gaps
+       Done when: you have a ranked gap list. Example: take one case on fundamentals, solve it end-to-end and say each step aloud.
+  5. [35 min] Closed-book self-quiz on hands-on problems
+       Done when: you have a score per topic. Example: take one case on hands-on problems, solve it end-to-end and say each step aloud.
+Checkpoint: You can name your top 3 weak spots.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Diagnose stage? 1-5 (Enter to skip)
+> USER: 5
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: 
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: 
+
+--- Stage 2/5: Learn (3 days) ---
+Purpose: Build real understanding of each core topic.
+A typical day (3 h):
+  1. [35 min] Study the core ideas of hands-on problems
+       Done when: you can summarise it in 3 sentences.
+  2. [35 min] Solve hard problems on common pitfalls
+       Done when: you solved most problems unaided. Example: take one case on common pitfalls, solve it end-to-end and say each step aloud.
+  3. [35 min] Work through a solved example of fundamentals
+       Done when: you could redo it unaided. Example: take one case on fundamentals, solve it end-to-end and say each step aloud.
+  4. [35 min] Active-recall round on hands-on problems (explain from memory)
+       Done when: you recalled >80% without notes. Example: take one case on hands-on problems, solve it end-to-end and say each step aloud.
+  5. [35 min] Study the core ideas of common pitfalls
+       Done when: you can summarise it in 3 sentences. Example: take one case on common pitfalls, solve it end-to-end and say each step aloud.
+Checkpoint: You can explain each topic without notes.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Learn stage? 1-5 (Enter to skip)
+> USER: 5
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: 
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: 
+
+--- Stage 3/5: Practice (3 days) ---
+Purpose: Apply what you learned under realistic conditions.
+A typical day (3 h):
+  1. [35 min] Solve hard problems on common pitfalls
+       Done when: you solved most problems unaided.
+  2. [35 min] Solve hard problems on fundamentals
+       Done when: you solved most problems unaided. Example: take one case on fundamentals, solve it end-to-end and say each step aloud.
+  3. [35 min] Active-recall round on hands-on problems (explain from memory)
+       Done when: you recalled >80% without notes. Example: take one case on hands-on problems, solve it end-to-end and say each step aloud.
+  4. [35 min] Solve hard problems on common pitfalls
+       Done when: you solved most problems unaided. Example: take one case on common pitfalls, solve it end-to-end and say each step aloud.
+  5. [35 min] Solve hard problems on fundamentals
+       Done when: you solved most problems unaided. Example: take one case on fundamentals, solve it end-to-end and say each step aloud.
+Checkpoint: You solve typical problems without peeking.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Practice stage? 1-5 (Enter to skip)
+> USER: 5
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: 
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: 
+
+--- Stage 4/5: Simulate (1 day) ---
+Purpose: Run a dress rehearsal, then learn from every mistake.
+A typical day (3 h):
+  1. [35 min] Timed mock covering fundamentals
+       Done when: the clock ran out or you finished.
+  2. [35 min] Review mistakes on hands-on problems; write the fix for each
+       Done when: each mistake has a written fix. Example: take one case on hands-on problems, solve it end-to-end and say each step aloud.
+  3. [35 min] Timed mock covering common pitfalls
+       Done when: the clock ran out or you finished.
+  4. [35 min] Review mistakes on fundamentals; write the fix for each
+       Done when: each mistake has a written fix. Example: take one case on fundamentals, solve it end-to-end and say each step aloud.
+  5. [35 min] List what you couldn't answer on hands-on problems; rank the gaps
+       Done when: you have a ranked gap list. Example: take one case on hands-on problems, solve it end-to-end and say each step aloud.
+Checkpoint: You finish a timed mock and know why each mistake happened.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Simulate stage? 1-5 (Enter to skip)
+> USER: 5
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: 
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: 
+
+--- Stage 5/5: Polish (1 day) ---
+Purpose: Close the last gaps, consolidate, and rest.
+A typical day (3 h):
+  1. [35 min] Review mistakes on hands-on problems; write the fix for each
+       Done when: each mistake has a written fix.
+  2. [35 min] Active-recall round on common pitfalls (explain from memory)
+       Done when: you recalled >80% without notes. Example: take one case on common pitfalls, solve it end-to-end and say each step aloud.
+  3. [35 min] Review mistakes on fundamentals; write the fix for each
+       Done when: each mistake has a written fix. Example: take one case on fundamentals, solve it end-to-end and say each step aloud.
+  4. [35 min] Light recap of hands-on problems, then rest
+       Done when: you stopped on time.
+  5. [35 min] Review mistakes on common pitfalls; write the fix for each
+       Done when: each mistake has a written fix. Example: take one case on common pitfalls, solve it end-to-end and say each step aloud.
+Checkpoint: You feel ready, and you slept.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Polish stage? 1-5 (Enter to skip)
+> USER: 5
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: 
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: 
+
+? COACH ASKS: Did last session's changes help? (y/n)
+> USER: y
+
+? COACH ASKS: Overall, how well did this session fit you? 1-5
+> USER: 5
+
+Session done. No changes needed.

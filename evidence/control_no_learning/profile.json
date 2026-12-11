@@ -1,0 +1,470 @@
+{
+  "sessions": 5,
+  "prefs": {
+    "detail": 0.5,
+    "challenge": 0.5,
+    "practice": 0.5,
+    "chunk": 0.5,
+    "questions": 1.0,
+    "examples": 0.5
+  },
+  "stable": {
+    "hours_per_day": 3.0,
+    "level": "intermediate"
+  },
+  "last_topics": [
+    "images",
+    "volumes",
+    "compose"
+  ],
+  "changelog": [],
+  "feedback_log": [
+    {
+      "session": 1,
+      "stage": "Diagnose",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 1,
+      "stage": "Learn",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 1,
+      "stage": "Practice",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 1,
+      "stage": "Simulate",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 1,
+      "stage": "Polish",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 2,
+      "stage": "Diagnose",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 2,
+      "stage": "Learn",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 2,
+      "stage": "Practice",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 2,
+      "stage": "Simulate",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 2,
+      "stage": "Polish",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 3,
+      "stage": "Diagnose",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 3,
+      "stage": "Learn",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 3,
+      "stage": "Practice",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 3,
+      "stage": "Simulate",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 3,
+      "stage": "Polish",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 4,
+      "stage": "Diagnose",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 4,
+      "stage": "Learn",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 4,
+      "stage": "Practice",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 4,
+      "stage": "Simulate",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 4,
+      "stage": "Polish",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 5,
+      "stage": "Diagnose",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 5,
+      "stage": "Learn",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 5,
+      "stage": "Practice",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 5,
+      "stage": "Simulate",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    },
+    {
+      "session": 5,
+      "stage": "Polish",
+      "rating": 2,
+      "tags": [
+        "too_long",
+        "too_easy",
+        "too_many_questions",
+        "want_examples"
+      ],
+      "note": "I'd like more worked examples"
+    }
+  ],
+  "history": [
+    {
+      "session": 1,
+      "goal": "prepare for exams (success: Pass my semester exams with 70%+ in 3 weeks)",
+      "questions": 6,
+      "opening_metrics": {
+        "chunk_min": 55,
+        "practice_share": 0.67,
+        "challenge": 0.5,
+        "detail": 0.5,
+        "example_density": 0.33
+      },
+      "avg_stage_rating": 2.0,
+      "stage_ratings": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overall": "2",
+      "prefs_end": {
+        "detail": 0.5,
+        "challenge": 0.5,
+        "practice": 0.5,
+        "chunk": 0.5,
+        "questions": 1.0,
+        "examples": 0.5
+      }
+    },
+    {
+      "session": 2,
+      "goal": "learn SQL for a data analyst interview",
+      "questions": 5,
+      "opening_metrics": {
+        "chunk_min": 55,
+        "practice_share": 0.67,
+        "challenge": 0.5,
+        "detail": 0.5,
+        "example_density": 0.33
+      },
+      "avg_stage_rating": 2.0,
+      "stage_ratings": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overall": "2",
+      "prefs_end": {
+        "detail": 0.5,
+        "challenge": 0.5,
+        "practice": 0.5,
+        "chunk": 0.5,
+        "questions": 1.0,
+        "examples": 0.5
+      }
+    },
+    {
+      "session": 3,
+      "goal": "prepare a 15 minute conference talk",
+      "questions": 5,
+      "opening_metrics": {
+        "chunk_min": 55,
+        "practice_share": 0.67,
+        "challenge": 0.5,
+        "detail": 0.5,
+        "example_density": 0.33
+      },
+      "avg_stage_rating": 2.0,
+      "stage_ratings": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overall": "2",
+      "prefs_end": {
+        "detail": 0.5,
+        "challenge": 0.5,
+        "practice": 0.5,
+        "chunk": 0.5,
+        "questions": 1.0,
+        "examples": 0.5
+      }
+    },
+    {
+      "session": 4,
+      "goal": "prepare for a system design interview round",
+      "questions": 5,
+      "opening_metrics": {
+        "chunk_min": 55,
+        "practice_share": 0.67,
+        "challenge": 0.5,
+        "detail": 0.5,
+        "example_density": 0.33
+      },
+      "avg_stage_rating": 2.0,
+      "stage_ratings": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overall": "2",
+      "prefs_end": {
+        "detail": 0.5,
+        "challenge": 0.5,
+        "practice": 0.5,
+        "chunk": 0.5,
+        "questions": 1.0,
+        "examples": 0.5
+      }
+    },
+    {
+      "session": 5,
+      "goal": "learn Docker basics for an internship",
+      "questions": 5,
+      "opening_metrics": {
+        "chunk_min": 55,
+        "practice_share": 0.67,
+        "challenge": 0.5,
+        "detail": 0.5,
+        "example_density": 0.33
+      },
+      "avg_stage_rating": 2.0,
+      "stage_ratings": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "overall": "2",
+      "prefs_end": {
+        "detail": 0.5,
+        "challenge": 0.5,
+        "practice": 0.5,
+        "chunk": 0.5,
+        "questions": 1.0,
+        "examples": 0.5
+      }
+    }
+  ]
+}

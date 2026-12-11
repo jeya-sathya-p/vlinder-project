@@ -1,0 +1,150 @@
+=== Session 2 ===
+What I changed after last session's feedback (0 adjustments):
+  - nothing new: last time's feedback didn't ask for changes.
+
+Question budget today: 6 (you told me how many questions you like).
+
+? COACH ASKS: What do you want to achieve? Be as specific as you can.
+> USER: learn SQL for a data analyst interview
+
+? COACH ASKS: How many days until the deadline?
+> USER: 12
+
+? COACH ASKS: Which topics matter most? (comma-separated)
+> USER: joins, window functions, indexing
+
+? COACH ASKS: How many hours per day can you really give? (Enter to keep your usual)
+> USER: 
+
+? COACH ASKS: Your current level: beginner / intermediate / advanced? (Enter to keep)
+> USER: 
+
+Plan for: learn SQL for a data analyst interview
+12 days, 3 h/day, level intermediate, topics: joins, window functions, indexing
+Stages: Diagnose (2d) -> Learn (3d) -> Practice (4d) -> Simulate (2d) -> Polish (1d)
+Rest rhythm: every 7th day is a half-day (days 7).
+
+--- Stage 1/5: Diagnose (2 days) ---
+Purpose: Find out what you already know and where the gaps are.
+A typical day (3 h):
+  1. [55 min] Closed-book self-quiz on joins
+       Done when: you have a score per topic.
+  2. [55 min] List what you couldn't answer on window functions; rank the gaps
+       Done when: you have a ranked gap list. Example: take one case on window functions, solve it end-to-end and say each step aloud.
+  3. [55 min] Closed-book self-quiz on indexing
+       Done when: you have a score per topic.
+Checkpoint: You can name your top 3 weak spots.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Diagnose stage? 1-5 (Enter to skip)
+> USER: 2
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: too_long,too_easy,too_many_questions
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: I'd like more worked examples
+
+--- Stage 2/5: Learn (3 days) ---
+Purpose: Build real understanding of each core topic.
+A typical day (3 h):
+  1. [55 min] Study the core ideas of window functions
+       Done when: you can summarise it in 3 sentences.
+  2. [55 min] Solve medium problems on indexing
+       Done when: you solved most problems unaided. Example: take one case on indexing, solve it end-to-end and say each step aloud.
+  3. [55 min] Work through a solved example of joins
+       Done when: you could redo it unaided.
+Checkpoint: You can explain each topic without notes.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Learn stage? 1-5 (Enter to skip)
+> USER: 2
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: too_long,too_easy,too_many_questions
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: I'd like more worked examples
+
+--- Stage 3/5: Practice (4 days) ---
+Purpose: Apply what you learned under realistic conditions.
+A typical day (3 h):
+  1. [55 min] Solve medium problems on indexing
+       Done when: you solved most problems unaided.
+  2. [55 min] Solve medium problems on joins
+       Done when: you solved most problems unaided. Example: take one case on joins, solve it end-to-end and say each step aloud.
+  3. [55 min] Active-recall round on window functions (explain from memory)
+       Done when: you recalled >80% without notes.
+Checkpoint: You solve typical problems without peeking.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Practice stage? 1-5 (Enter to skip)
+> USER: 2
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: too_long,too_easy,too_many_questions
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: I'd like more worked examples
+
+--- Stage 4/5: Simulate (2 days) ---
+Purpose: Run a dress rehearsal, then learn from every mistake.
+A typical day (3 h):
+  1. [55 min] Timed mock covering joins
+       Done when: the clock ran out or you finished.
+  2. [55 min] Review mistakes on window functions; write the fix for each
+       Done when: each mistake has a written fix. Example: take one case on window functions, solve it end-to-end and say each step aloud.
+  3. [55 min] Timed mock covering indexing
+       Done when: the clock ran out or you finished.
+Checkpoint: You finish a timed mock and know why each mistake happened.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Simulate stage? 1-5 (Enter to skip)
+> USER: 2
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: too_long,too_easy,too_many_questions
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: I'd like more worked examples
+
+--- Stage 5/5: Polish (1 day) ---
+Purpose: Close the last gaps, consolidate, and rest.
+A typical day (3 h):
+  1. [55 min] Review mistakes on window functions; write the fix for each
+       Done when: each mistake has a written fix.
+  2. [55 min] Active-recall round on indexing (explain from memory)
+       Done when: you recalled >80% without notes. Example: take one case on indexing, solve it end-to-end and say each step aloud.
+  3. [55 min] Review mistakes on joins; write the fix for each
+       Done when: each mistake has a written fix.
+Checkpoint: You feel ready, and you slept.
+
+? COACH ASKS: Work through it, then type: done / help / skip
+> USER: done
+
+? COACH ASKS: How useful was the Polish stage? 1-5 (Enter to skip)
+> USER: 2
+
+? COACH ASKS: What should change? Pick any (numbers or names, comma-separated), or Enter.
+  1=too_long, 2=too_short, 3=too_easy, 4=too_hard, 5=more_practice, 6=more_theory, 7=too_detailed, 8=need_detail, 9=too_many_questions, 10=want_examples, 11=too_many_examples
+> USER: too_long,too_easy,too_many_questions
+
+? COACH ASKS: Anything else you want me to know? (optional; avoid personal data)
+> USER: I'd like more worked examples
+
+? COACH ASKS: Overall, how well did this session fit you? 1-5
+> USER: 2
+
+Session done. No changes needed.
